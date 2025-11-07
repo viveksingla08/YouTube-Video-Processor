@@ -1,0 +1,31 @@
+# Core requirements for YouTube Video Processor
+# Basic transcript downloading
+youtube-transcript-api>=0.6.0
+
+# Natural language processing
+nltk>=3.8
+
+# Optional: OpenAI integration
+openai>=1.0.0
+
+# Optional: Hugging Face transformers for local summarization
+transformers>=4.21.0
+torch>=2.0.0
+
+# Optional: Additional ML libraries
+numpy>=1.21.0
+scipy>=1.9.0
+
+# Utility libraries
+requests>=2.25.0
+python-dateutil>=2.8.0
+
+# Development and testing (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+black>=22.0.0
+flake8>=5.0.0
+
+# For better CLI experience
+colorama>=0.4.4
+tqdm>=4.64.0

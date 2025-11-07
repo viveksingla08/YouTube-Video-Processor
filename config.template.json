@@ -1,0 +1,39 @@
+{
+  "openai_api_key": "",
+  "azure_openai_api_key": "",
+  "azure_openai_endpoint": "",
+  "azure_openai_api_version": "2024-02-15-preview",
+  "default_settings": {
+    "transcript_languages": ["en", "en-US", "en-GB"],
+    "allow_auto_generated": true,
+    "default_summarizer": "extractive",
+    "output_format": "txt",
+    "output_directory": "./data_output"
+  },
+  "openai_settings": {
+    "model": "gpt-3.5-turbo",
+    "temperature": 0.3,
+    "max_tokens": null,
+    "default_summary_type": "detailed"
+  },
+  "azure_openai_settings": {
+    "deployment_name": "gpt-35-turbo",
+    "temperature": 0.3,
+    "max_tokens": null,
+    "default_summary_type": "detailed"
+  },
+  "huggingface_settings": {
+    "model": "facebook/bart-large-cnn",
+    "max_length": 150,
+    "min_length": 30
+  },
+  "extractive_settings": {
+    "default_num_sentences": null,
+    "max_length": null
+  },
+  "logging": {
+    "level": "INFO",
+    "log_to_file": true,
+    "log_directory": "./logs"
+  }
+}
